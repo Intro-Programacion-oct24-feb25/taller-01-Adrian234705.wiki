@@ -8,5 +8,11 @@ Los pasos para crear en **NetBeans** son los siguientes:
 ![image](https://github.com/user-attachments/assets/f1a27358-904d-4688-bc2b-6bf14390937d)
 # 4. Presionamos **Next** y ponemos el nombre del proyecto y luego ponemos **Finish** y se creara el proyecto 
 ![image](https://github.com/user-attachments/assets/732d0060-4194-4a99-b522-39208545c6f2)
+# 5. De ahí seleccionamos **nuestro proyecto** 
+![image](https://github.com/user-attachments/assets/7233998a-4a7d-4791-83dd-77f6cf4de36c)
+# 6. Seleccionamos **Todo code application logic here** 
+![image](https://github.com/user-attachments/assets/02a4d8ce-22fb-4f6a-a118-fde52cefcf35)
+
+
 
 
