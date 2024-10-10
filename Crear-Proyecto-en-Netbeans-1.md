@@ -12,6 +12,9 @@ Los pasos para crear en **NetBeans** son los siguientes:
 ![image](https://github.com/user-attachments/assets/7233998a-4a7d-4791-83dd-77f6cf4de36c)
 # 6. Seleccionamos **Todo code application logic here** 
 ![image](https://github.com/user-attachments/assets/02a4d8ce-22fb-4f6a-a118-fde52cefcf35)
+# 7. Damos Enter y escribimos la palabra **System.out.pristin**
+![image](https://github.com/user-attachments/assets/3bf1c84c-907c-4ff6-8ed0-62ea779c501e)
+
 
 
 
