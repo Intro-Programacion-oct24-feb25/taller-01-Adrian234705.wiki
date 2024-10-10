@@ -1,4 +1,4 @@
-# Mi primer mi Proyecto 
+# Mi primer Proyecto 
 Los pasos para crear en **NetBeans** son los siguientes: 
 # 1. Entramos a **NetBeans**
 ![image](https://github.com/user-attachments/assets/515da4a0-06cb-4bf9-a6d2-f6e27dc703e0)
