@@ -15,7 +15,9 @@ Los pasos para crear en **NetBeans** son los siguientes:
 # 7. Damos Enter y escribimos la palabra **System.out.pristin**
 ![image](https://github.com/user-attachments/assets/3bf1c84c-907c-4ff6-8ed0-62ea779c501e)
 # 8. Después escribimos el nombre de nuestro proyecto 
-![image](https://github.com/user-attachments/assets/18097d40-59c6-43fb-bc55-d3221c9086d0)
+![image](https://github.com/user-attachments/assets/b12b6246-2af5-4d4f-9760-ef6bc5fd50c6)
+# 9. Vamos al nombre de nuestro proyecto y aplastamos clic izquierdo y seleccionamos **Run**
+![image](https://github.com/user-attachments/assets/1f13a349-ba29-4840-a4d1-b34cd615cee6)
 
 
 
